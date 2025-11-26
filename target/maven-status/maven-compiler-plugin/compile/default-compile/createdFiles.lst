@@ -1,0 +1,11 @@
+com/mycompany/wildcarearnaucalvo/controller/DeleteRefugi.class
+com/mycompany/wildcarearnaucalvo/controller/AnimalsPerSalut.class
+com/mycompany/wildcarearnaucalvo/model/Animal.class
+com/mycompany/wildcarearnaucalvo/controller/RefugisInfo.class
+com/mycompany/wildcarearnaucalvo/controller/NewRefugi.class
+com/mycompany/wildcarearnaucalvo/controller/NewAnimal.class
+com/mycompany/wildcarearnaucalvo/dao/WildCareDAO.class
+com/mycompany/wildcarearnaucalvo/controller/StatsServlet.class
+com/mycompany/wildcarearnaucalvo/controller/NewSalut.class
+com/mycompany/wildcarearnaucalvo/model/Refugi.class
+com/mycompany/wildcarearnaucalvo/exceptions/WildCareException.class

@@ -1,0 +1,11 @@
+/home/arnau/NetBeansProjects/WildCareArnauCalvo/src/main/java/com/mycompany/wildcarearnaucalvo/controller/RefugisInfo.java
+/home/arnau/NetBeansProjects/WildCareArnauCalvo/src/main/java/com/mycompany/wildcarearnaucalvo/controller/StatsServlet.java
+/home/arnau/NetBeansProjects/WildCareArnauCalvo/src/main/java/com/mycompany/wildcarearnaucalvo/exceptions/WildCareException.java
+/home/arnau/NetBeansProjects/WildCareArnauCalvo/src/main/java/com/mycompany/wildcarearnaucalvo/model/Animal.java
+/home/arnau/NetBeansProjects/WildCareArnauCalvo/src/main/java/com/mycompany/wildcarearnaucalvo/dao/WildCareDAO.java
+/home/arnau/NetBeansProjects/WildCareArnauCalvo/src/main/java/com/mycompany/wildcarearnaucalvo/controller/NewRefugi.java
+/home/arnau/NetBeansProjects/WildCareArnauCalvo/src/main/java/com/mycompany/wildcarearnaucalvo/controller/NewSalut.java
+/home/arnau/NetBeansProjects/WildCareArnauCalvo/src/main/java/com/mycompany/wildcarearnaucalvo/controller/AnimalsPerSalut.java
+/home/arnau/NetBeansProjects/WildCareArnauCalvo/src/main/java/com/mycompany/wildcarearnaucalvo/controller/NewAnimal.java
+/home/arnau/NetBeansProjects/WildCareArnauCalvo/src/main/java/com/mycompany/wildcarearnaucalvo/controller/DeleteRefugi.java
+/home/arnau/NetBeansProjects/WildCareArnauCalvo/src/main/java/com/mycompany/wildcarearnaucalvo/model/Refugi.java
